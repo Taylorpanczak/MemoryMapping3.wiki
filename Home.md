@@ -1,4 +1,4 @@
-Welcome to the MemoryMapping2 wiki!
+Welcome to the MemoryMapping3 wiki!
 
-https://taylorpanczak.github.io/MemoryMapping2/. 
+https://taylorpanczak.github.io/MemoryMapping3/
 
